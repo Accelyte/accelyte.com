@@ -1,0 +1,18 @@
+/* Dosedial's pages: the app's own colours (oat paper and spruce; pine night and mint in dark). */
+:root{color-scheme:light dark;--bg:#f6f3ec;--ink:#0e1513;--soft:#5c635f;--accent:#1f6f5c;--line:#e3ded2}
+@media (prefers-color-scheme:dark){:root{--bg:#0e1513;--ink:#eef2f0;--soft:#a9b3ae;--accent:#7fd6b8;--line:#22302b}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Avenir Next",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+header{background:#12463a;color:#f6f3ec;padding:40px max(5vw,20px) 32px}
+header>*{max-width:720px;margin-left:auto;margin-right:auto}
+header a{color:#7fd6b8}
+main{max-width:calc(720px + 2*max(5vw,20px));margin:0 auto;padding:32px max(5vw,20px) 64px}
+h1,h2{font-weight:600;line-height:1.2;letter-spacing:-.01em}
+h1{font-size:clamp(30px,5vw,40px);margin-top:0;margin-bottom:8px}
+h2{font-size:22px;margin:36px 0 8px}
+a{color:var(--accent);text-underline-offset:.15em}
+.meta{color:#cfe3da;margin-top:0;margin-bottom:0}
+p,li{max-width:68ch}
+footer{border-top:1px solid var(--line);color:var(--soft);font-size:15px;padding:20px max(5vw,20px);text-align:center}
+footer a{display:inline-block;padding:10px 6px}
