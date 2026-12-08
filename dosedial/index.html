@@ -9,61 +9,84 @@
 <meta property="og:description" content="Your next dose, your reminders and your progress in one place. Your log stays on your iPhone.">
 <meta property="og:image" content="https://accelyte.com/dosedial/icon.png">
 <meta property="og:url" content="https://accelyte.com/dosedial/">
+<meta name="theme-color" content="#f6f3ec" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0e1513" media="(prefers-color-scheme: dark)">
 <link rel="icon" href="icon.png">
 <link rel="apple-touch-icon" href="icon.png">
 <link rel="stylesheet" href="style.css">
 <link rel="stylesheet" href="product.css">
 </head>
 <body class="product">
-<nav class="bar" aria-label="Dosedial">
-  <a class="brand" href="./"><img src="icon.png" alt="" width="44" height="44">Dosedial</a>
-  <span class="links"><a href="help/">Help</a><a href="privacy/">Privacy</a><a href="terms/">Terms</a></span>
-</nav>
+<div class="page">
+<div class="wrap">
+  <nav class="bar" aria-label="Dosedial">
+    <a class="brand" href="./"><img src="icon.png" alt="" width="44" height="44">Dosedial</a>
+    <span class="links"><a href="help/">Help</a><a href="privacy/">Privacy</a><a href="terms/">Terms</a></span>
+  </nav>
 
-<main>
-  <section class="hero">
-    <svg class="dial" viewBox="150 150 724 724" role="img" aria-label="The Dosedial week dial: seven segments, five of them filled">
-      <g fill="none" stroke-width="84" stroke-linecap="round">
-        <path class="s1" d="M577.5 219.2A300 300 0 0 1 700.1 278.3"/>
-        <path class="s2" d="M781.7 380.6A300 300 0 0 1 812.0 513.3"/>
-        <path class="s3" d="M782.9 641.0A300 300 0 0 1 698.0 747.4"/>
-        <path class="s4" d="M580.0 804.2A300 300 0 0 1 444.0 804.2"/>
-        <path class="s5" d="M326.0 747.4A300 300 0 0 1 241.1 641.0"/>
-        <path class="s6" d="M212.0 513.3A300 300 0 0 1 242.3 380.6"/>
-        <path class="s7" d="M323.9 278.3A300 300 0 0 1 446.5 219.2"/>
-      </g>
-      <circle class="dot" cx="512" cy="512" r="84"/>
-    </svg>
-    <div class="pitch">
-      <h1>Your dose days, on one dial.</h1>
-      <p class="lead">Dosedial is a private log for people on a GLP-1 medication, whether it is a weekly injection or a daily pill. It keeps your next dose, your reminders and your progress in one calm place.</p>
-      <p class="soon">Coming soon for iPhone</p>
-    </div>
-  </section>
+  <main>
+    <section class="hero">
+      <div class="pitch">
+        <h1>Your dose days, on one dial.</h1>
+        <p class="lead">A private log for people on a GLP-1 medication, whether it is a weekly injection or a daily pill.</p>
+        <p class="soon">Coming soon for iPhone</p>
+      </div>
+      <div class="stage">
+        <svg class="ring" viewBox="150 150 724 724" aria-hidden="true" focusable="false"><g fill="none" stroke-width="84" stroke-linecap="round"><path class="s1" d="M577.5 219.2A300 300 0 0 1 700.1 278.3"/><path class="s2" d="M781.7 380.6A300 300 0 0 1 812.0 513.3"/><path class="s3" d="M782.9 641.0A300 300 0 0 1 698.0 747.4"/><path class="s4" d="M580.0 804.2A300 300 0 0 1 444.0 804.2"/><path class="s5" d="M326.0 747.4A300 300 0 0 1 241.1 641.0"/><path class="s6" d="M212.0 513.3A300 300 0 0 1 242.3 380.6"/><path class="s7" d="M323.9 278.3A300 300 0 0 1 446.5 219.2"/></g></svg>
+        <div class="phone">
+          <picture>
+            <source srcset="today-dark.jpg" media="(prefers-color-scheme: dark)">
+            <img src="today-light.jpg" width="720" height="1564" alt="Dosedial's Today screen. The next dose is in 3 days, on Friday at 9:00 AM.">
+          </picture>
+        </div>
+        <div class="toast" aria-hidden="true"><img src="icon.png" width="40" height="40" alt=""><b>Dose due today</b><time>now</time><span>Tap to log it when you've taken it.</span></div>
+      </div>
+    </section>
 
-  <section class="does" aria-labelledby="does">
-    <h2 id="does">What it does</h2>
-    <ul>
-      <li>Shows your next dose at a glance.</li>
-      <li>Reminds you on dose day, on the Lock Screen and in the Dynamic Island.</li>
-      <li>Logs each dose and where you injected it.</li>
-      <li>Follows your weight, side effects, protein and water over time.</li>
-      <li>Keeps count of your supply and what it costs.</li>
-      <li>Makes a report you can take to your doctor.</li>
-    </ul>
-  </section>
+    <section class="moment" aria-labelledby="glance">
+      <div class="words"><h2 id="glance">Your next dose, at a glance.</h2><p>Open the app and the dial shows how far away it is. One look, and you know.</p></div>
+      <div class="pic" aria-hidden="true">
+        <div class="next"><svg viewBox="150 150 724 724" focusable="false"><g fill="none" stroke-width="84" stroke-linecap="round"><path class="s1" d="M577.5 219.2A300 300 0 0 1 700.1 278.3"/><path class="s2" d="M781.7 380.6A300 300 0 0 1 812.0 513.3"/><path class="s3" d="M782.9 641.0A300 300 0 0 1 698.0 747.4"/><path class="s4" d="M580.0 804.2A300 300 0 0 1 444.0 804.2"/><path class="s5" d="M326.0 747.4A300 300 0 0 1 241.1 641.0"/><path class="s6" d="M212.0 513.3A300 300 0 0 1 242.3 380.6"/><path class="s7" d="M323.9 278.3A300 300 0 0 1 446.5 219.2"/></g></svg><div><strong>In 3 days</strong><span>Friday at 9:00 AM</span></div></div>
+      </div>
+    </section>
 
-  <section class="private" aria-labelledby="private">
-    <h2 id="private">Private by design</h2>
-    <p>There is no account to create. There are no ads and no tracking. Everything you log stays on your iPhone, and we never see it.</p>
-    <p><a href="privacy/">Read the privacy policy</a></p>
-  </section>
+    <section class="moment" aria-labelledby="finds">
+      <div class="words"><h2 id="finds">Dose day finds you.</h2><p>A reminder on the Lock Screen and a card in the Dynamic Island, so the day does not slip past.</p></div>
+      <div class="pic" aria-hidden="true">
+        <div class="live">
+          <div class="island"><svg viewBox="150 150 724 724" focusable="false"><g fill="none" stroke-width="84" stroke-linecap="round"><path class="s1" d="M577.5 219.2A300 300 0 0 1 700.1 278.3"/><path class="s2" d="M781.7 380.6A300 300 0 0 1 812.0 513.3"/><path class="s3" d="M782.9 641.0A300 300 0 0 1 698.0 747.4"/><path class="s4" d="M580.0 804.2A300 300 0 0 1 444.0 804.2"/><path class="s5" d="M326.0 747.4A300 300 0 0 1 241.1 641.0"/><path class="s6" d="M212.0 513.3A300 300 0 0 1 242.3 380.6"/><path class="s7" d="M323.9 278.3A300 300 0 0 1 446.5 219.2"/></g></svg><div><b>Dose day</b><span>Planned for 9:00 AM</span></div><em>Log</em></div>
+          <div class="alert"><img src="icon.png" width="40" height="40" alt=""><b>Dose due today</b><time>now</time><span>Tap to log it when you've taken it.</span></div>
+        </div>
+      </div>
+    </section>
 
-  <section class="note">
-    <p>Dosedial is a log and a reminder. It does not give medical advice and does not tell you what dose to take. Follow the instructions of your doctor or pharmacist.</p>
-    <p>Questions? <a href="help/">See the help page</a> or write to <a href="mailto:hello@accelyte.com">hello@accelyte.com</a>.</p>
-  </section>
-</main>
+    <section class="moment" aria-labelledby="doctor">
+      <div class="words"><h2 id="doctor">Ready for your doctor.</h2><p>Your doses, weight and side effects in one clear report, to take to your next visit.</p></div>
+      <div class="pic" aria-hidden="true">
+        <div class="sheet"><b>Dosedial report</b><small>September to December</small>
+          <svg viewBox="0 0 280 90" focusable="false"><path d="M4 18 C60 22 90 40 140 48 S220 70 276 74" fill="none" stroke-width="4" stroke-linecap="round"/></svg>
+          <i></i><i></i><i></i><i></i></div>
+      </div>
+    </section>
+
+    <section class="also" aria-labelledby="also">
+      <h2 id="also">And the everyday things</h2>
+      <ul><li>Where you injected</li><li>Weight</li><li>Side effects</li><li>Protein and water</li><li>Supply and cost</li></ul>
+    </section>
+
+    <section class="private" aria-labelledby="private">
+      <h2 id="private">Your log stays on your iPhone.</h2>
+      <p>There is no account to create. There are no ads and no tracking. We never see what you log.</p>
+      <a href="privacy/">Read the privacy policy</a>
+    </section>
+
+    <section class="note">
+      <p>Dosedial is a log and a reminder. It does not give medical advice and does not tell you what dose to take. Follow the instructions of your doctor or pharmacist.</p>
+      <p>Questions? <a href="help/">See the help page</a> or write to <a href="mailto:hello@accelyte.com">hello@accelyte.com</a>.</p>
+    </section>
+  </main>
+</div>
+</div>
 <footer><a href="help/">Help</a> · <a href="privacy/">Privacy policy</a> · <a href="terms/">Terms of use</a> · © Copyright Accelyte. All rights reserved.</footer>
 </body>
 </html>
