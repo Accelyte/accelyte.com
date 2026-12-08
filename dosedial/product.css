@@ -1,0 +1,56 @@
+/* The Dosedial product page. Loaded after style.css; everything here is under .product.
+   The dial is the app's icon drawn large: spruce on oat paper, mint on pine night in dark.
+   Flat colour only: no glow, no gradients. */
+.product{--fill:#1f6f5c;--rest:#d9d3c4;--band:#12463a;--band-ink:#f6f3ec;--band-soft:#cfe3da;--band-link:#7fd6b8}
+@media (prefers-color-scheme:dark){.product{--fill:#7fd6b8;--rest:#243d36;--band:#15201d;--band-ink:#eef2f0;--band-soft:#a9b3ae}}
+
+.product main{max-width:1080px;padding:0 max(5vw,20px) 72px}
+.product p,.product li{max-width:none}
+
+.product .bar{display:flex;align-items:center;justify-content:space-between;max-width:1080px;margin:0 auto;padding:18px max(5vw,20px)}
+.product .brand{display:inline-flex;align-items:center;gap:12px;color:var(--ink);font-size:20px;font-weight:600;letter-spacing:-.01em;text-decoration:none}
+.product .brand img{border-radius:22.5%;box-shadow:0 0 0 1px var(--line)}
+.product .links a{display:inline-block;padding:12px 0 12px 22px;color:var(--ink);text-decoration:none}
+.product .links a:hover{text-decoration:underline}
+
+.product .hero{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);align-items:center;gap:clamp(28px,6vw,80px);padding:clamp(28px,7vw,88px) 0 clamp(40px,8vw,96px)}
+.product .dial{width:100%;max-width:440px;justify-self:center}
+.product .dial path{stroke:var(--rest)}
+.product .dial .s1,.product .dial .s2,.product .dial .s3,.product .dial .s4,.product .dial .s5{stroke:var(--fill)}
+.product .dial .dot{fill:var(--fill)}
+.product h1{font-size:clamp(38px,6.4vw,68px);line-height:1.04;letter-spacing:-.03em;margin:0 0 22px;text-wrap:balance}
+.product .lead{font-size:clamp(18px,2.1vw,21px);line-height:1.55;color:var(--soft);margin:0 0 26px;max-width:34em}
+.product .soon{display:inline-block;margin:0;padding:10px 18px;border-radius:999px;border:1.5px solid var(--fill);color:var(--fill);font-weight:600;white-space:nowrap}
+
+.product h2{font-size:clamp(24px,3vw,30px);letter-spacing:-.02em;margin:0 0 18px}
+.product .does{padding:8px 0 clamp(44px,7vw,84px)}
+.product .does ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr));column-gap:clamp(28px,6vw,72px)}
+.product .does li{position:relative;padding:17px 0 17px 38px;border-top:1px solid var(--line);font-size:19px;line-height:1.4}
+/* One segment of the dial marks each line. */
+.product .does li::before{content:"";position:absolute;left:0;top:1.62em;width:22px;height:8px;border-radius:4px;background:var(--fill)}
+
+.product .private{background:var(--band);color:var(--band-ink);border-radius:28px;padding:clamp(28px,5vw,56px)}
+.product .private p{font-size:clamp(19px,2.3vw,24px);line-height:1.45;max-width:30em;margin:0 0 18px}
+.product .private p:last-child{font-size:17px;margin:0}
+.product .private a{color:var(--band-link)}
+
+.product .note{padding-top:clamp(32px,5vw,56px);color:var(--soft)}
+.product .note p{max-width:44em;margin:0 0 12px}
+
+.product a:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:4px}
+
+@media (max-width:760px){
+  .product .hero{grid-template-columns:1fr;gap:28px}
+  .product .dial{max-width:min(62vw,280px);justify-self:start}
+}
+
+/* The one moment of motion: the five days fill one after another, as the dial does in the app. */
+@media (prefers-reduced-motion:no-preference){
+  .product .dial .s1,.product .dial .s2,.product .dial .s3,.product .dial .s4,.product .dial .s5{animation:fill .45s ease-out backwards}
+  .product .dial .s2{animation-delay:.09s}
+  .product .dial .s3{animation-delay:.18s}
+  .product .dial .s4{animation-delay:.27s}
+  .product .dial .s5{animation-delay:.36s}
+  /* backwards: before its turn a segment waits empty; after, it rests in its own (filled) colour. */
+  @keyframes fill{from{stroke:var(--rest)}}
+}
