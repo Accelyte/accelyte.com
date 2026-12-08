@@ -1,79 +1,65 @@
-/* accelyte.com: one screen. The words stay on the quiet left; the apps sit on a slate field on
-   the right (a band across the page on a phone), with faint rings from the Dosedial dial. */
+/* accelyte.com: one screen. The company is quiet; each app brings its own colour. A fine dot
+   pattern sits behind it all. */
 :root{color-scheme:light dark;--bg:#f2f3f1;--ink:#121614;--soft:#5b625e;--line:#dcdfdb;--tile:#ffffff;
-  --field:#1d2a35;--field-ring:#243444;--on-field:#eef2f5;--on-field-soft:#aebbc8;--app:#1f6f5c;--on-app:#ffffff}
+  --dot:#b5beb6;--app:#1f6f5c;--on-app:#ffffff}
 @media (prefers-color-scheme:dark){:root{--bg:#0f1211;--ink:#eef1ef;--soft:#a3aca7;--line:#252b28;--tile:#181d1b;
-  --field:#141b22;--field-ring:#1b2530;--app:#7fd6b8;--on-app:#0f1211}}
+  --dot:#323b37;--app:#7fd6b8;--on-app:#0f1211}}
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 "Avenir Next",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
-a{color:inherit;text-underline-offset:.15em}
+a{color:inherit}
 a:focus-visible{outline:3px solid currentColor;outline-offset:4px;border-radius:6px}
 
-/* The field reaches past the column to the page edges; the page clips it, so it never adds
-   scrolling. */
-.page{position:relative;overflow:hidden}
+/* Background: a fine dot grid, clearest in the top right corner, fading out before the text.
+   Fixed to the window, so it stays put while the page scrolls on a phone. */
+body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;
+  background-image:radial-gradient(var(--dot) 1.4px,transparent 1.7px);background-size:22px 22px;
+  -webkit-mask-image:radial-gradient(130% 110% at 100% 0%,#000 0%,rgba(0,0,0,.7) 50%,rgba(0,0,0,.15) 100%);
+  mask-image:radial-gradient(130% 110% at 100% 0%,#000 0%,rgba(0,0,0,.7) 50%,rgba(0,0,0,.15) 100%)}
 
 /* Header, the message, footer: always exactly one screen, also on a phone (svh leaves room for
    Safari's bars), and taller only when the text needs it. */
 .screen{min-height:100vh;min-height:100svh;display:grid;grid-template-rows:auto 1fr auto;
-  max-width:1120px;margin:0 auto;
+  max-width:1080px;margin:0 auto;
   padding:max(24px,env(safe-area-inset-top)) max(6vw,24px) max(24px,env(safe-area-inset-bottom))}
 
 .name{font-size:21px;font-weight:600;letter-spacing:-.01em;text-decoration:none;display:inline-block;padding:8px 0}
 
-main{align-self:center;padding:48px 0;display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);
-  gap:48px clamp(40px,7vw,100px);align-items:center}
+main{align-self:center;padding:48px 0;display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:40px clamp(40px,7vw,96px);align-items:end}
+@media (max-width:860px){main{grid-template-columns:1fr}}
 
-h1{font-size:clamp(40px,6vw,74px);line-height:1.02;letter-spacing:-.035em;font-weight:600;margin:0 0 20px;text-wrap:balance}
-.lead{font-size:clamp(18px,2vw,21px);color:var(--soft);margin:0 0 36px;max-width:30em}
-h2{font-size:17px;font-weight:600;margin:0 0 12px}
-.about{border-top:1px solid var(--line);padding-top:18px;max-width:34em}
-.about p{color:var(--soft);margin:0 0 8px;font-size:16px}
+.about{border-top:1px solid var(--line);padding-top:20px}
+.about h2{font-size:17px;font-weight:600;margin:0 0 10px}
+.about p{color:var(--soft);margin:0 0 10px;max-width:34em}
 .about p:last-child{margin-bottom:0}
+.about a{color:var(--ink);text-underline-offset:.15em}
+h1{font-size:clamp(40px,6.4vw,76px);line-height:1.02;letter-spacing:-.035em;font-weight:600;margin:0 0 22px;max-width:12em;text-wrap:balance}
+.lead{font-size:clamp(18px,2.2vw,22px);color:var(--soft);margin:0 0 clamp(36px,6vw,64px);max-width:30em}
 
-/* Our apps, on the field. */
-.apps{position:relative;z-index:0}
-.field{position:absolute;z-index:-1;top:-100vh;bottom:-100vh;left:-48px;right:-100vw;background:var(--field);overflow:hidden}
-.rings{position:absolute;width:900px;height:900px;left:-110px;top:calc(100vh - 330px)}
-.rings path{stroke:var(--field-ring)}
-.apps h2{color:var(--on-field)}
-
-/* The whole card is the link to the app's page. */
-.card{display:block;text-decoration:none;background:var(--tile);border-radius:28px;padding:24px;
+/* Our apps: the whole card is the link to the app's page. */
+.label{font-size:17px;font-weight:600;margin:0 0 12px}
+.card{display:block;max-width:420px;text-decoration:none;background:var(--tile);border-radius:28px;padding:20px;
   box-shadow:0 0 0 1px var(--line);transition:transform .25s ease,box-shadow .25s ease}
 .card .top{display:flex;gap:16px;align-items:center}
 .card img{flex:none;border-radius:22.5%;box-shadow:0 0 0 1px var(--line)}
 .card .title{display:block;font-size:24px;font-weight:600;letter-spacing:-.015em;line-height:1.15}
 .card .for{display:block;margin-top:2px;color:var(--soft);font-size:15px}
-.card .what{display:block;margin:18px 0 20px;font-size:17px}
-.card .row{display:flex;gap:12px;align-items:center;justify-content:space-between}
+.card .row{display:flex;gap:12px;align-items:center;justify-content:space-between;margin-top:18px}
 .status{font-size:14px;font-weight:600;padding:6px 12px;border:1.5px solid var(--app);color:var(--app);border-radius:999px}
 .go{flex:none;display:grid;place-items:center;width:40px;height:40px;border-radius:50%;
   color:var(--app);box-shadow:inset 0 0 0 1.5px var(--line);transition:transform .25s ease,background-color .25s ease,color .25s ease}
-
 @media (hover:hover){
-  .card:hover{transform:translateY(-4px);box-shadow:0 0 0 1px var(--line),0 22px 44px -16px rgba(0,0,0,.55)}
-  .card:hover .title{text-decoration:underline;text-decoration-thickness:2px}
+  .card:hover{transform:translateY(-4px);box-shadow:0 0 0 1px var(--line),0 22px 44px -18px rgba(0,0,0,.35)}
+  .card:hover .title{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.15em}
   .card:hover .go{background:var(--app);color:var(--on-app);box-shadow:none;transform:translateX(3px)}
 }
 .card:active{transform:scale(.985)}
-.card:focus-visible{outline:3px solid var(--on-field);outline-offset:5px;border-radius:28px}
+.card:focus-visible{outline-offset:5px;border-radius:28px}
 @media (prefers-reduced-motion:reduce){
   .card,.go{transition:none}
   .card:hover,.card:active,.card:hover .go{transform:none}
 }
 
-footer{position:relative;z-index:1;display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px;
-  color:var(--soft);font-size:15px;border-top:1px solid var(--line);padding-top:18px}
+footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px;color:var(--soft);font-size:15px;
+  border-top:1px solid var(--line);padding-top:18px}
 footer a{color:var(--ink);padding:4px 0}
-footer .copy{color:var(--on-field-soft)}
-
-/* Phone and narrow windows: one column, the field becomes a band across the page. */
-@media (max-width:860px){
-  main{grid-template-columns:1fr}
-  .apps{padding:28px 0 32px}
-  .field{top:0;bottom:0;left:-100vw;right:-100vw}
-  .rings{width:520px;height:520px;left:auto;top:-190px;right:calc(100vw - 280px)}
-  footer .copy{color:var(--soft)}
-}
