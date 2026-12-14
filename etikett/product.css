@@ -1,0 +1,163 @@
+/* The Etikett product page. Loaded after style.css; everything here is under .product.
+   The subject is a paper label, so the page shows labels: the one that goes on the pack coming
+   out of a printer in the hero, and the ones on the shelf edge on a rail across the page.
+   Plum on lilac paper with turmeric, as in the app; labels stay white paper in dark too. */
+.product{--plum:#2a1a3e;--night:#1c1029;--raised:#33214b;--turmeric:#ffc42e;--lilac:#e4dcf7;--tile:#ffffff;
+  --found:#5fe39a;--mint:#c9efd9;--on-mint:#0f5a3c;--sky:#d3e7ff;--on-sky:#0d4a8a;--coral:#ffd9d0;--on-coral:#8e2415;
+  --red:#d61221;--yellow:#ffde1a;--label:"Helvetica Neue",Helvetica,Arial,sans-serif}
+@media (prefers-color-scheme:dark){.product{--lilac:#2e2145;--tile:#22163a;
+  --mint:#173d2c;--on-mint:#8fe0b5;--sky:#12314f;--on-sky:#9ccbff;--coral:#4a1c14;--on-coral:#ffb3a3}}
+
+.product .page{overflow:hidden}
+.product .wrap{max-width:1180px;margin:0 auto;padding:0 max(5vw,20px)}
+.product main{max-width:none;margin:0;padding:0}
+.product p,.product li{max-width:none}
+.product a:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:4px}
+.product h1,.product h2,.product h3{font-weight:800;letter-spacing:-.022em;text-wrap:balance}
+
+.product .bar{display:flex;align-items:center;justify-content:space-between;padding:18px 0}
+.product .brand{display:inline-flex;align-items:center;gap:12px;color:var(--ink);font-size:21px;font-weight:800;letter-spacing:-.02em;text-decoration:none}
+.product .brand img{border-radius:22.5%}
+.product .links a{display:inline-block;padding:12px 0 12px 22px;color:var(--ink);text-decoration:none}
+.product .links a:hover{text-decoration:underline}
+
+/* Hero: the words, and beside them the pack's own text with the label that comes of it. */
+.product .hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:clamp(24px,5vw,72px);
+  padding:clamp(20px,4vw,48px) 0 clamp(56px,8vw,104px)}
+.product h1{font-size:clamp(44px,6.4vw,88px);line-height:1;letter-spacing:-.03em;margin:0 0 24px}
+.product .lead{font-size:clamp(18px,2vw,22px);line-height:1.5;color:var(--soft);margin:0 0 30px;max-width:27em}
+.product .soon{display:inline-block;margin:0;padding:11px 20px;border-radius:999px;background:var(--plum);color:#fff;font-weight:700}
+@media (prefers-color-scheme:dark){.product .soon{background:var(--turmeric);color:var(--plum)}}
+
+/* Everything on the stage is sized from the stage's own width (cqw), so it is the same picture at any size. */
+.product .stage{position:relative;justify-self:center;width:min(100%,540px);aspect-ratio:1/1.04;border-radius:9%/8.8%;
+  background:var(--turmeric);container-type:inline-size;font-family:var(--label);color:#000}
+.product .pack{position:absolute;left:5%;top:6%;width:62%;transform:rotate(-6deg);padding:4cqw 4.4cqw 5cqw;
+  background:#c9a16c;color:#3a2713;border-radius:1.2cqw;font-size:3.3cqw;line-height:1.28;
+  font-family:"Avenir Next Condensed","Arial Narrow",Arial,sans-serif;font-weight:500;box-shadow:0 3cqw 6cqw -3cqw rgba(60,35,0,.5)}
+.product .pack b{display:block;font-size:3.5cqw;letter-spacing:.02em}
+.product .pack i{display:block;margin-top:1.2cqw;font-style:normal;opacity:.75}
+
+.product .printer{position:absolute;right:7%;top:29%;width:64%;transform:rotate(2.5deg)}
+.product .slot{position:relative;z-index:1;height:5cqw;margin:0 -3.4cqw;border-radius:2.5cqw;background:var(--plum);
+  box-shadow:inset 0 -1.6cqw 0 rgba(0,0,0,.4),0 1.5cqw 3cqw -1cqw rgba(60,35,0,.5)}
+.product .feed{overflow:hidden;margin-top:-1.6cqw;filter:drop-shadow(0 3.5cqw 4cqw rgba(60,35,0,.38))}
+.product .label{background:#fff;padding:5cqw 3.6cqw 3.6cqw;font-size:2.55cqw;line-height:1.32}
+.product .label p{margin:0 0 1.5cqw}
+.product .label .head{display:flex;justify-content:space-between;gap:2cqw;font-size:3.5cqw;line-height:1.2;margin-bottom:1cqw}
+.product .label .kind{font-weight:700}
+.product .label .table{border-top:.35cqw solid #000;padding-top:1.2cqw;margin-bottom:1.5cqw}
+.product .label .table b{display:block}
+.product .label .table span{display:flex;justify-content:space-between}
+.product .label .table em{font-style:normal}
+
+/* The one moment of motion: the label is printed. */
+@media (prefers-reduced-motion:no-preference){
+  .product .label{animation:print 1.5s cubic-bezier(.3,.6,.25,1) .5s backwards}
+  @keyframes print{from{transform:translateY(-101%)}}
+}
+
+/* Three steps, each with a small drawing of that part of the app. It is a sequence, so it is numbered. */
+.product .steps{padding:clamp(40px,6vw,72px) 0;border-top:1px solid var(--line)}
+.product h2{font-size:clamp(30px,4vw,50px);line-height:1.04;margin:0 0 14px}
+.product .steps ol{list-style:none;margin:clamp(24px,3vw,36px) 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,2.4vw,28px);counter-reset:step}
+.product .steps li{counter-increment:step;background:var(--tile);border-radius:30px;padding:12px 12px 24px;box-shadow:0 0 0 1px var(--line)}
+.product .steps h3{font-size:22px;line-height:1.15;letter-spacing:-.02em;margin:20px 12px 8px;display:flex;align-items:center;gap:10px}
+.product .steps h3::before{content:counter(step);flex:none;display:grid;place-items:center;width:30px;height:30px;border-radius:50%;
+  background:var(--turmeric);color:var(--plum);font-size:16px;letter-spacing:0}
+.product .steps p{margin:0 12px;color:var(--soft);font-size:16px;line-height:1.5}
+.product .pic{display:grid;place-items:center;height:210px;border-radius:20px;background:var(--lilac);overflow:hidden}
+
+.product .finder{position:relative;width:min(82%,250px);height:164px;border-radius:22px;background:var(--night);padding:46px 22px 0;display:grid;gap:9px;align-content:start}
+.product .finder em{position:absolute;left:50%;top:12px;transform:translateX(-50%);white-space:nowrap;font-style:normal;font-size:12px;font-weight:700;
+  color:#0b3d26;background:var(--found);border-radius:999px;padding:3px 11px}
+.product .finder span{height:13px;border-radius:4px;background:rgba(255,255,255,.2);box-shadow:0 0 0 2px var(--found)}
+.product .finder span:nth-of-type(2){width:86%}
+.product .finder span:nth-of-type(3){width:58%}
+.product .finder u{position:absolute;left:50%;bottom:10px;width:30px;height:30px;margin-left:-15px;border-radius:50%;background:#fff;box-shadow:0 0 0 3px var(--night),0 0 0 6px var(--found)}
+
+.product .rows{width:min(90%,300px);background:var(--tile);border-radius:16px;font-size:13.5px;box-shadow:0 0 0 1px var(--line)}
+.product .rows div{display:grid;grid-template-columns:1.15fr 1fr auto;gap:8px;align-items:center;padding:11px 12px;border-left:4px solid #35b37e}
+.product .rows div:nth-child(2){border-left-color:#3b8fe8}
+.product .rows div+div{border-top:1px solid var(--line)}
+.product .rows span:first-child{color:var(--soft)}
+.product .rows b{background:var(--turmeric);color:var(--plum);font-weight:800}
+.product .rows em,.product dt{font-style:normal;font-size:12px;font-weight:700;border-radius:999px;padding:2px 9px;white-space:nowrap}
+.product .known{background:var(--mint);color:var(--on-mint)}
+.product .check{background:var(--sky);color:var(--on-sky)}
+.product .missing{background:var(--coral);color:var(--on-coral)}
+
+/* Labels on their backing paper, as they leave the roll. */
+.product .roll{display:flex;gap:10px;padding:14px 0 14px 14px;margin-left:18%;background:#cfc3e6;border-radius:8px 0 0 8px;transform:rotate(-4deg)}
+@media (prefers-color-scheme:dark){.product .roll{background:#4a3a68}}
+.product .strip{flex:none;width:112px;height:134px;background:#fff;border-radius:7px;padding:14px 12px;display:grid;gap:8px;align-content:start}
+.product .strip b{height:13px;width:74%;border-radius:4px;background:var(--plum)}
+.product .strip i{height:7px;border-radius:4px;background:#d5cbe6}
+.product .strip i:nth-of-type(2){width:58%;background:var(--turmeric)}
+.product .strip i:nth-of-type(3){width:80%}
+
+/* The review screen itself, and what its colours mean. */
+.product .moment{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(28px,6vw,96px);align-items:center;
+  padding:clamp(40px,6vw,80px) 0;border-top:1px solid var(--line)}
+.product .phone{justify-self:center;width:min(100%,330px);aspect-ratio:660/1380;border-radius:15%/7.2%;background:var(--plum);padding:3.2%;
+  box-shadow:0 40px 80px -34px rgba(42,26,62,.55)}
+.product .phone img{display:block;width:100%;height:100%;object-fit:cover;object-position:top;border-radius:12.5%/6%}
+@media (prefers-color-scheme:dark){.product .phone{background:#22163a;box-shadow:0 0 0 1.5px #3a2a52,0 40px 80px -30px rgba(0,0,0,.6)}}
+.product .moment p{color:var(--soft);font-size:clamp(18px,1.9vw,21px);line-height:1.5;margin:0;max-width:26em}
+.product dl{margin:26px 0;display:grid;gap:12px}
+.product dl div{display:flex;align-items:baseline;gap:12px}
+.product dt{flex:none;font-size:14px;padding:3px 12px;min-width:76px;text-align:center}
+.product dd{margin:0}
+.product .moment .reads{font-size:16px}
+
+/* The shelf edge: the rail runs from one side of the window to the other with the labels in it. */
+.product .shelf{background:var(--night);color:#fff;padding:clamp(48px,7vw,88px) 0 clamp(52px,7vw,92px)}
+.product .shelf h2{font-size:clamp(34px,5vw,64px);max-width:11em}
+.product .shelf p{color:#cfc6de;font-size:clamp(18px,1.9vw,21px);line-height:1.5;margin:0;max-width:32em}
+.product .rail{margin-top:clamp(32px,5vw,56px);background:var(--raised);box-shadow:inset 0 3px 0 rgba(255,255,255,.08),inset 0 -6px 0 rgba(0,0,0,.28);
+  overflow-x:auto;scrollbar-width:none}
+.product .rail::-webkit-scrollbar{display:none}
+.product .tags{display:flex;gap:18px;width:max-content;margin:0 auto;padding:20px max(5vw,20px) 24px}
+.product .tag{flex:none;width:322px;height:203px;background:#fff;color:#000;padding:13px 14px;font-family:var(--label);font-size:11.5px;line-height:1.2;
+  display:flex;flex-direction:column;box-shadow:0 10px 18px -10px rgba(0,0,0,.6)}
+.product .tag .name{display:flex;justify-content:space-between;gap:10px;font-size:16px;white-space:nowrap}
+.product .tag>small{font-size:11.5px;margin-top:2px}
+.product .tag .price{flex:1;display:flex;align-items:flex-end;justify-content:flex-end;gap:10px;padding-bottom:7px}
+.product .was{margin-right:auto;padding-bottom:3px}
+.product .was b{display:block;font-size:16px}
+.product .was .until{font-size:11.5px;margin-bottom:6px}
+/* The price as on the printed label: kronor large, the öre at their top with "kr" under. A line
+   as high as the capitals (.72) makes each box the height of its figures, so they line up by their edges. */
+.product .fig{display:inline-flex;align-items:stretch;gap:.03em;font-weight:700;font-size:74px;line-height:.72;letter-spacing:-.02em;white-space:nowrap}
+.product .fig sup,.product .fig sub{position:static;vertical-align:baseline;line-height:.72;letter-spacing:0}
+.product .fig sup{display:flex;flex-direction:column;justify-content:space-between;font-size:.46em}
+.product .fig sub{align-self:flex-end;font-size:.64em}
+.product .fig small{align-self:flex-end;font-size:.4em;line-height:.72;letter-spacing:0;margin-right:.3em}
+.product .fig.offer{font-size:56px;background:var(--red);color:#fff;border-radius:9px;padding:12px 12px 12px}
+.product .foot{display:flex;align-items:flex-end;justify-content:space-between;gap:10px}
+.product .bars{width:104px;height:36px;background:repeating-linear-gradient(90deg,#000 0 2px,#fff 2px 3px,#000 3px 4px,#fff 4px 7px,#000 7px 10px,#fff 10px 11px,#000 11px 12px,#fff 12px 15px,#000 15px 16px,#fff 16px 18px)}
+.product .jmf{background:var(--yellow);box-shadow:inset 0 0 0 1.5px #000;padding:5px 9px 6px}
+.product .jmf b{display:block;font-size:17px}
+.product .jmf i{display:block;font-style:normal;font-size:10.5px}
+
+.product .also{padding:clamp(40px,6vw,72px) 0}
+.product .also ul{list-style:none;margin:18px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:10px}
+.product .also li{padding:10px 18px;border-radius:999px;background:var(--tile);box-shadow:inset 0 0 0 1.5px var(--line);font-weight:600}
+
+/* Turmeric with plum on it in both schemes: it is the app's own pair. */
+.product .private{background:var(--turmeric);color:var(--plum);border-radius:36px;padding:clamp(32px,6vw,72px);margin:0 0 48px}
+.product .private h2{font-size:clamp(34px,5vw,64px);max-width:11em;margin-bottom:16px}
+.product .private p{font-size:clamp(18px,2vw,21px);line-height:1.5;max-width:30em;margin:0 0 20px}
+.product .private a{color:var(--plum);font-weight:700}
+.product .private a:focus-visible{outline-color:var(--plum)}
+
+.product .note{color:var(--soft);padding-bottom:40px}
+.product .note p{max-width:44em;margin:0 0 12px}
+
+@media (max-width:860px){
+  .product .hero,.product .moment{grid-template-columns:1fr}
+  .product .stage{width:min(100%,440px);margin-top:8px}
+  .product .steps ol{grid-template-columns:1fr}
+  .product .phone{width:min(78%,300px)}
+  .product .tags{margin:0}
+}

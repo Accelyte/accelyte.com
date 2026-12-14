@@ -40,6 +40,10 @@ h1{font-size:clamp(40px,6.4vw,76px);line-height:1.02;letter-spacing:-.035em;font
 .label{font-size:17px;font-weight:600;margin:0 0 12px}
 .card{display:block;max-width:420px;text-decoration:none;background:var(--tile);border-radius:28px;padding:20px;
   box-shadow:0 0 0 1px var(--line);transition:transform .25s ease,box-shadow .25s ease}
+.card+.card{margin-top:14px}
+/* Each app's card in its own colour: Dosedial's spruce is the default, Etikett has its plum (turmeric at night). */
+.card.etikett{--app:#5a3a8c;--on-app:#ffffff}
+@media (prefers-color-scheme:dark){.card.etikett{--app:#ffc42e;--on-app:#2a1a3e}}
 .card .top{display:flex;gap:16px;align-items:center}
 .card img{flex:none;border-radius:22.5%;box-shadow:0 0 0 1px var(--line)}
 .card .title{display:block;font-size:24px;font-weight:600;letter-spacing:-.015em;line-height:1.15}
