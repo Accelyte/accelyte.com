@@ -16,7 +16,8 @@
 .product h1,.product h2,.product h3{font-weight:800;letter-spacing:-.022em;text-wrap:balance}
 
 .product .bar{display:flex;align-items:center;justify-content:space-between;padding:18px 0}
-.product .brand{display:inline-flex;align-items:center;gap:12px;color:var(--ink);font-size:21px;font-weight:800;letter-spacing:-.02em;text-decoration:none}
+/* The wordmark is the app's own: the name in small letters, Avenir Next Heavy, as on its home screen. */
+.product .brand{display:inline-flex;align-items:center;gap:12px;color:var(--ink);font-size:30px;line-height:1;font-weight:900;letter-spacing:0;text-decoration:none}
 .product .brand img{border-radius:22.5%}
 .product .links a{display:inline-block;padding:12px 0 12px 22px;color:var(--ink);text-decoration:none}
 .product .links a:hover{text-decoration:underline}
