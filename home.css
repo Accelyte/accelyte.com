@@ -44,6 +44,9 @@ h1{font-size:clamp(40px,6.4vw,76px);line-height:1.02;letter-spacing:-.035em;font
 /* Each app's card in its own colour: Dosedial's spruce is the default, Etikett has its plum (turmeric at night). */
 .card.etikett{--app:#5a3a8c;--on-app:#ffffff}
 @media (prefers-color-scheme:dark){.card.etikett{--app:#ffc42e;--on-app:#2a1a3e}}
+/* Etikett's name is its wordmark: small letters, Avenir Next Heavy, in the app's plum (lilac at night). */
+.card.etikett .title{font-size:27px;font-weight:900;letter-spacing:0;color:#2a1a3e}
+@media (prefers-color-scheme:dark){.card.etikett .title{color:#f3eefa}}
 .card .top{display:flex;gap:16px;align-items:center}
 .card img{flex:none;border-radius:22.5%;box-shadow:0 0 0 1px var(--line)}
 .card .title{display:block;font-size:24px;font-weight:600;letter-spacing:-.015em;line-height:1.15}
