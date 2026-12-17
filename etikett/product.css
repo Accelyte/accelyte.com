@@ -15,10 +15,17 @@
 .product a:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:4px}
 .product h1,.product h2,.product h3{font-weight:800;letter-spacing:-.022em;text-wrap:balance}
 
-.product .bar{display:flex;align-items:center;justify-content:space-between;padding:18px 0}
-/* The wordmark is the app's own: the name in small letters, Avenir Next Heavy, as on its home screen. */
-.product .brand{display:inline-flex;align-items:center;gap:12px;color:var(--ink);font-size:30px;line-height:1;font-weight:900;letter-spacing:0;text-decoration:none}
-.product .brand img{border-radius:22.5%}
+.product .bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:4px 0;padding:18px 0}
+/* The logo: the app icon beside the name, outlined from Avenir Next Heavy. The icon stands on the letters'
+   baseline and is as tall as the k; the i's dot is a small tilted label. The letters take the text colour. */
+.product .brand{display:inline-flex;color:var(--ink);text-decoration:none}
+.product .brand svg{display:block;height:40px;width:auto}
+.product .brand .dot{fill:#ffb61a}
+@media (prefers-color-scheme:dark){.product .brand .dot{fill:#ffc42e}}
+/* On a phone the logo and the three links share one line: the logo a little smaller, the links closer. */
+@media (max-width:520px){.product .brand svg{height:26px}.product .links a{padding-left:12px}}
+@media (max-width:380px){.product .brand svg{height:24px}.product .links a{padding-left:10px;font-size:16px}}
+.product .links a:first-child{padding-left:0}
 .product .links a{display:inline-block;padding:12px 0 12px 22px;color:var(--ink);text-decoration:none}
 .product .links a:hover{text-decoration:underline}
 

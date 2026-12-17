@@ -7,6 +7,14 @@ body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Avenir Next",
 header{background:#2a1a3e;color:#f4f2f7;padding:40px max(5vw,20px) 32px}
 header>*{max-width:720px;margin-left:auto;margin-right:auto}
 header a{color:#ffc42e}
+/* The logo on the plum header: white letters, the i's dot a turmeric label; it leads to the product page. */
+/* Lines in the header line up with its title (not the 68ch of body text). */
+header>p{max-width:720px}
+header .home{margin:0 auto 22px}
+header .brand{display:inline-block;color:#fff;text-decoration:none}
+header .brand svg{display:block;height:32px;width:auto}
+header .brand .dot{fill:#ffc42e}
+header .brand:focus-visible{outline:3px solid #ffc42e;outline-offset:4px;border-radius:6px}
 main{max-width:calc(720px + 2*max(5vw,20px));margin:0 auto;padding:32px max(5vw,20px) 64px}
 h1,h2{font-weight:700;line-height:1.2;letter-spacing:-.01em}
 h1{font-size:clamp(30px,5vw,40px);margin-top:0;margin-bottom:8px}

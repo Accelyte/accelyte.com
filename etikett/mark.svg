@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 155.2 155.2" role="img" aria-label="Etikett">
+<g transform="translate(2.0 2.0) scale(0.14766)">
+<defs><linearGradient id="etk-bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3D2959"/><stop offset="1" stop-color="#221432"/></linearGradient><linearGradient id="etk-tu" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFD452"/><stop offset="1" stop-color="#FFBA1F"/></linearGradient><clipPath id="etk-sq"><rect width="1024" height="1024" rx="229"/></clipPath></defs>
+<g clip-path="url(#etk-sq)"><rect width="1024" height="1024" fill="url(#etk-bg)"/>
+<rect x="11" y="11" width="1002" height="1002" rx="218" fill="none" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="22"/>
+<g transform="rotate(-8 512 512)"><rect x="172" y="222" width="680" height="580" rx="128" fill="url(#etk-tu)"/><path d="M565.3 468.6Q565.3 451.2 552.6 440.1Q539.9 428.9 518.2 428.9Q494.6 428.9 481.6 441.9Q468.6 455.0 466.7 468.6ZM688.7 515.1Q688.7 523.2 688.4 531.5Q688.1 539.9 687.5 545.5L468.0 545.5Q468.6 554.2 473.9 561.0Q479.1 567.8 486.9 572.8Q494.6 577.7 504.2 580.2Q513.9 582.7 523.8 582.7Q543.6 582.7 557.0 575.5Q570.3 568.4 577.1 559.7L678.8 611.2Q657.1 646.5 615.8 667.0Q574.6 687.5 520.1 687.5Q484.7 687.5 451.2 676.3Q417.8 665.1 392.0 643.1Q366.3 621.1 350.8 588.3Q335.3 555.4 335.3 512.0Q335.3 471.7 349.6 439.1Q363.8 406.6 388.3 384.0Q412.8 361.3 446.0 348.9Q479.1 336.5 517.0 336.5Q555.4 336.5 587.0 349.9Q618.6 363.2 641.3 387.1Q663.9 410.9 676.3 443.8Q688.7 476.7 688.7 515.1Z" fill="#2A1A3E"/></g></g>
+</g>
+</svg>
