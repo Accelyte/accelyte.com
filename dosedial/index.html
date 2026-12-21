@@ -9,8 +9,8 @@
 <meta property="og:description" content="Your next dose, your reminders and your progress in one place. Your log stays on your iPhone.">
 <meta property="og:image" content="https://accelyte.com/dosedial/icon.png">
 <meta property="og:url" content="https://accelyte.com/dosedial/">
-<meta name="theme-color" content="#f6f3ec" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#0e1513" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#ff9e85" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#502a21" media="(prefers-color-scheme: dark)">
 <link rel="icon" href="icon.png">
 <link rel="apple-touch-icon" href="icon.png">
 <link rel="stylesheet" href="style.css">
@@ -27,41 +27,49 @@
   <main>
     <section class="hero">
       <div class="pitch">
-        <h1>Your dose days, on one dial.</h1>
+        <h1>Your days, from one dose to the next.</h1>
         <p class="lead">A private log for people on a GLP-1 medication, whether it is a weekly injection or a daily pill.</p>
         <p class="soon">Coming soon for iPhone</p>
       </div>
       <div class="stage">
-        <svg class="ring" viewBox="150 150 724 724" aria-hidden="true" focusable="false"><g fill="none" stroke-width="84" stroke-linecap="round"><path class="s1" d="M577.5 219.2A300 300 0 0 1 700.1 278.3"/><path class="s2" d="M781.7 380.6A300 300 0 0 1 812.0 513.3"/><path class="s3" d="M782.9 641.0A300 300 0 0 1 698.0 747.4"/><path class="s4" d="M580.0 804.2A300 300 0 0 1 444.0 804.2"/><path class="s5" d="M326.0 747.4A300 300 0 0 1 241.1 641.0"/><path class="s6" d="M212.0 513.3A300 300 0 0 1 242.3 380.6"/><path class="s7" d="M323.9 278.3A300 300 0 0 1 446.5 219.2"/></g></svg>
+        <div class="sun" aria-hidden="true"></div>
         <div class="phone">
           <picture>
             <source srcset="today-dark.jpg" media="(prefers-color-scheme: dark)">
-            <img src="today-light.jpg" width="720" height="1564" alt="Dosedial's Today screen. The next dose is in 3 days, on Friday at 9:00 AM.">
+            <img src="today-light.jpg" width="720" height="1564" alt="Dosedial's Today screen. It is day 4 after the dose; the next dose is in 3 days, on Thursday at 9:00 AM.">
           </picture>
         </div>
-        <div class="toast" aria-hidden="true"><img src="icon.png" width="40" height="40" alt=""><b>Dose due today</b><time>now</time><span>Tap to log it when you've taken it.</span></div>
       </div>
     </section>
 
     <section class="moment" aria-labelledby="glance">
-      <div class="words"><h2 id="glance">Your next dose, at a glance.</h2><p>Open the app and the dial shows how far away it is. One look, and you know.</p></div>
+      <div class="words"><h2 id="glance">Your next dose, at a glance.</h2><p>The sun moves along its path from one dose to the next. One look, and you know which day it is and when the next dose is planned.</p></div>
       <div class="pic" aria-hidden="true">
-        <div class="next"><svg viewBox="150 150 724 724" focusable="false"><g fill="none" stroke-width="84" stroke-linecap="round"><path class="s1" d="M577.5 219.2A300 300 0 0 1 700.1 278.3"/><path class="s2" d="M781.7 380.6A300 300 0 0 1 812.0 513.3"/><path class="s3" d="M782.9 641.0A300 300 0 0 1 698.0 747.4"/><path class="s4" d="M580.0 804.2A300 300 0 0 1 444.0 804.2"/><path class="s5" d="M326.0 747.4A300 300 0 0 1 241.1 641.0"/><path class="s6" d="M212.0 513.3A300 300 0 0 1 242.3 380.6"/><path class="s7" d="M323.9 278.3A300 300 0 0 1 446.5 219.2"/></g></svg><div><strong>In 3 days</strong><span>Friday at 9:00 AM</span></div></div>
+        <div class="next"><div class="arc"><svg viewBox="0 0 300 130" aria-hidden="true" focusable="false"><line class="p" x1="2" y1="113.6" x2="298" y2="113.6" stroke-width="2.4"/><polyline class="p" points="16.4,113.6 16.5,110.7 16.6,107.8 16.9,104.9 17.4,102.0 17.9,99.1 18.5,96.2 19.3,93.4 20.2,90.6 21.2,87.7 22.3,84.9 23.6,82.2 24.9,79.4 26.4,76.7 28.0,74.1 29.6,71.4 31.4,68.8 33.3,66.3 35.3,63.7 37.4,61.3 39.6,58.8 41.9,56.5 44.3,54.1 46.8,51.9 49.4,49.6 52.1,47.5 54.8,45.4 57.7,43.3 60.6,41.4 63.6,39.5 66.7,37.6 69.9,35.8 73.1,34.1 76.4,32.5 79.8,30.9 83.2,29.4 86.7,28.0 90.2,26.7 93.8,25.4 97.5,24.2 101.2,23.1 104.9,22.1 108.7,21.2 112.5,20.3 116.4,19.5 120.3,18.8 124.2,18.2 128.1,17.7 132.1,17.3 136.0,16.9 140.0,16.7 144.0,16.5 148.0,16.4 152.0,16.4 156.0,16.5 160.0,16.7 164.0,16.9 167.9,17.3 171.9,17.7 175.8,18.2 179.7,18.8" stroke-width="4"/><polyline class="p" points="179.7,18.8 182.6,19.3 185.5,19.9 188.4,20.5 191.3,21.2 194.1,21.9 196.9,22.6 199.7,23.4 202.5,24.2 205.3,25.1 208.0,26.0 210.7,27.0 213.3,28.0 215.9,29.1 218.5,30.2 221.1,31.3 223.6,32.5 226.1,33.7 228.5,35.0 230.9,36.3 233.3,37.6 235.6,39.0 237.9,40.4 240.1,41.9 242.3,43.3 244.5,44.9 246.6,46.4 248.6,48.0 250.6,49.6 252.6,51.3 254.5,53.0 256.3,54.7 258.1,56.5 259.8,58.2 261.5,60.1 263.1,61.9 264.7,63.7 266.2,65.6 267.6,67.5 269.0,69.5 270.4,71.4 271.6,73.4 272.8,75.4 274.0,77.4 275.1,79.4 276.1,81.5 277.1,83.6 278.0,85.6 278.8,87.7 279.6,89.9 280.3,92.0 280.9,94.1 281.5,96.2 282.0,98.4 282.4,100.6 282.8,102.7 283.1,104.9 283.3,107.1 283.5,109.2 283.6,111.4 283.6,113.6" stroke-width="4" stroke-dasharray="0 10.4"/><circle class="m" cx="16.4" cy="113.6" r="6.0"/><circle class="m" cx="29.6" cy="71.4" r="6.0"/><circle class="m" cx="66.7" cy="37.6" r="6.0"/><circle class="m" cx="120.3" cy="18.8" r="6.0"/><circle class="o" cx="233.3" cy="37.6" r="4.8" stroke-width="2.4"/><circle class="o" cx="270.4" cy="71.4" r="4.8" stroke-width="2.4"/><circle class="o" cx="283.6" cy="113.6" r="4.8" stroke-width="2.4"/><circle class="s" cx="179.7" cy="18.8" r="13.4" stroke-width="2.0"/></svg><div><strong>Day 4</strong><span>after your dose</span></div></div><small>Next dose Thursday at 9:00 AM, in 3 days</small></div>
       </div>
     </section>
 
     <section class="moment" aria-labelledby="finds">
-      <div class="words"><h2 id="finds">Dose day finds you.</h2><p>A reminder on the Lock Screen and a card in the Dynamic Island, so the day does not slip past.</p></div>
+      <div class="words"><h2 id="finds">Log it without opening the app.</h2><p>On dose day a card waits on your Lock Screen. Log the dose right there, on the widget or in Control Center, and undo it for a minute if you tapped by mistake. If you want, an alarm rings at dose time.</p><p class="small">The buttons need iOS 26 or later, the alarm iOS 26.1.</p></div>
       <div class="pic" aria-hidden="true">
         <div class="live">
-          <div class="island"><svg viewBox="150 150 724 724" focusable="false"><g fill="none" stroke-width="84" stroke-linecap="round"><path class="s1" d="M577.5 219.2A300 300 0 0 1 700.1 278.3"/><path class="s2" d="M781.7 380.6A300 300 0 0 1 812.0 513.3"/><path class="s3" d="M782.9 641.0A300 300 0 0 1 698.0 747.4"/><path class="s4" d="M580.0 804.2A300 300 0 0 1 444.0 804.2"/><path class="s5" d="M326.0 747.4A300 300 0 0 1 241.1 641.0"/><path class="s6" d="M212.0 513.3A300 300 0 0 1 242.3 380.6"/><path class="s7" d="M323.9 278.3A300 300 0 0 1 446.5 219.2"/></g></svg><div><b>Dose day</b><span>Planned for 9:00 AM</span></div><em>Log</em></div>
+          <div class="card"><div class="top"><svg viewBox="0 0 120 56" aria-hidden="true" focusable="false"><line class="p" x1="2" y1="43.2" x2="118" y2="43.2" stroke-width="1.8"/><polyline class="p" points="12.8,43.2 12.8,42.3 12.9,41.4 13.0,40.5 13.1,39.6 13.3,38.7 13.6,37.8 13.8,36.9 14.1,36.0 14.5,35.1 14.9,34.2 15.3,33.4 15.8,32.5 16.3,31.7 16.9,30.8 17.5,30.0 18.1,29.2 18.8,28.4 19.5,27.6 20.2,26.8 21.0,26.1 21.8,25.3 22.7,24.6 23.5,23.9 24.5,23.2 25.4,22.5 26.4,21.9 27.4,21.2 28.4,20.6 29.5,20.0 30.6,19.4 31.7,18.9 32.8,18.3 34.0,17.8 35.2,17.3 36.4,16.9 37.6,16.4 38.9,16.0 40.2,15.6 41.4,15.2 42.8,14.9 44.1,14.6 45.4,14.3 46.8,14.0 48.1,13.8 49.5,13.6 50.9,13.4 52.3,13.2 53.7,13.1 55.1,13.0 56.5,12.9 57.9,12.8 59.3,12.8 60.7,12.8 62.1,12.8 63.5,12.9 64.9,13.0 66.3,13.1 67.7,13.2 69.1,13.4 70.5,13.6" stroke-width="3"/><polyline class="p" points="70.5,13.6 71.5,13.7 72.6,13.9 73.6,14.1 74.6,14.3 75.6,14.5 76.6,14.7 77.6,15.0 78.6,15.2 79.5,15.5 80.5,15.8 81.4,16.1 82.4,16.4 83.3,16.8 84.2,17.1 85.1,17.5 86.0,17.8 86.9,18.2 87.7,18.6 88.6,19.0 89.4,19.4 90.2,19.9 91.1,20.3 91.8,20.8 92.6,21.2 93.4,21.7 94.1,22.2 94.8,22.7 95.5,23.2 96.2,23.7 96.9,24.2 97.6,24.8 98.2,25.3 98.8,25.9 99.4,26.5 100.0,27.0 100.5,27.6 101.1,28.2 101.6,28.8 102.1,29.4 102.5,30.0 103.0,30.6 103.4,31.3 103.8,31.9 104.2,32.5 104.6,33.2 104.9,33.8 105.2,34.5 105.5,35.1 105.8,35.8 106.0,36.4 106.2,37.1 106.4,37.8 106.6,38.4 106.8,39.1 106.9,39.8 107.0,40.5 107.1,41.2 107.2,41.8 107.2,42.5 107.2,43.2" stroke-width="3" stroke-dasharray="0 7.8"/><circle class="s" cx="70.5" cy="13.6" r="10.1" stroke-width="1.5"/></svg><div><b>Dose day</b><span>Planned for 9:00 AM</span></div></div><div class="buttons"><em>Log dose</em><i>Later</i></div></div>
           <div class="alert"><img src="icon.png" width="40" height="40" alt=""><b>Dose due today</b><time>now</time><span>Tap to log it when you've taken it.</span></div>
         </div>
       </div>
     </section>
 
+    <section class="moment" aria-labelledby="label">
+      <div class="words"><h2 id="label">Read a label with the camera.</h2><p>Point the camera at the nutrition table on a pack. The numbers are read on your iPhone. You check each one, then add what you had. The photo is not kept.</p></div>
+      <div class="pic" aria-hidden="true">
+        <div class="table"><b>From the label</b><small>per portion</small>
+          <dl><dt>Protein</dt><dd>8.4 g</dd><dt>Fiber</dt><dd>1.3 g</dd><dt>Calories</dt><dd>98 kcal</dd></dl>
+          <em>Add</em></div>
+      </div>
+    </section>
+
     <section class="moment" aria-labelledby="doctor">
-      <div class="words"><h2 id="doctor">Ready for your doctor.</h2><p>Your doses, weight and side effects in one clear report, to take to your next visit.</p></div>
+      <div class="words"><h2 id="doctor">Ready for your doctor.</h2><p>Your doses, weight, side effects and nutrition in one clear report, with a row for each dose, to take to your next visit.</p></div>
       <div class="pic" aria-hidden="true">
         <div class="sheet"><b>Dosedial report</b><small>September to December</small>
           <svg viewBox="0 0 280 90" focusable="false"><path d="M4 18 C60 22 90 40 140 48 S220 70 276 74" fill="none" stroke-width="4" stroke-linecap="round"/></svg>
@@ -71,7 +79,7 @@
 
     <section class="also" aria-labelledby="also">
       <h2 id="also">And the everyday things</h2>
-      <ul><li>Where you injected</li><li>Weight</li><li>Side effects</li><li>Protein and water</li><li>Supply and cost</li></ul>
+      <ul><li>Where you injected</li><li>Weight</li><li>Side effects</li><li>Protein, water and fiber</li><li>Supply and cost</li><li>Each dose and the days after it</li><li>Appetite and energy, two taps a day</li><li>A backup file you keep yourself</li></ul>
     </section>
 
     <section class="private" aria-labelledby="private">
