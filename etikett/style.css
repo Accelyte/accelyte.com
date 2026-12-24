@@ -10,11 +10,13 @@ header a{color:#ffc42e}
 /* The logo on the plum header: white letters, the i's dot a turmeric label; it leads to the product page. */
 /* Lines in the header line up with its title (not the 68ch of body text). */
 header>p{max-width:720px}
-header .home{margin:0 auto 22px}
+header .home{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:0 24px;margin:0 auto 16px}
 header .brand{display:inline-block;color:#fff;text-decoration:none}
 header .brand svg{display:block;height:32px;width:auto}
 header .brand .dot{fill:#ffc42e}
-header .brand:focus-visible{outline:3px solid #ffc42e;outline-offset:4px;border-radius:6px}
+/* The same page in the other language. */
+header .language{display:inline-flex;align-items:center;min-height:44px}
+header .brand:focus-visible,header .language:focus-visible{outline:3px solid #ffc42e;outline-offset:4px;border-radius:6px}
 main{max-width:calc(720px + 2*max(5vw,20px));margin:0 auto;padding:32px max(5vw,20px) 64px}
 h1,h2{font-weight:700;line-height:1.2;letter-spacing:-.01em}
 h1{font-size:clamp(30px,5vw,40px);margin-top:0;margin-bottom:8px}
@@ -24,3 +26,34 @@ a{color:var(--accent);text-underline-offset:.15em}
 p,li{max-width:68ch}
 footer{border-top:1px solid var(--line);color:var(--soft);font-size:15px;padding:20px max(5vw,20px);text-align:center}
 footer a{display:inline-block;padding:10px 6px}
+
+/* Help, privacy and terms only: the product page (product.css) has sizes of its own. */
+body:not(.product) h3{font-size:18px;font-weight:700;line-height:1.3;margin:1.5em 0 .25em}
+body:not(.product) b{font-weight:600}
+body:not(.product) main p,body:not(.product) main ul{margin-block:0 .85em}
+body:not(.product) main li{margin-bottom:.35em}
+/* What a long page holds, as a list of links: rows high enough for a thumb. */
+body:not(.product) nav ul{list-style:none;padding:0}
+body:not(.product) nav li{margin:0}
+body:not(.product) nav li a{display:block;padding:9px 0}
+/* A licence in full, closed until it is asked for; its lines are broken where the page is narrow. */
+body:not(.product) details{border-top:1px solid var(--line);max-width:68ch}
+body:not(.product) details:last-of-type{border-bottom:1px solid var(--line)}
+body:not(.product) summary{padding:10px 0;min-height:44px;cursor:pointer;color:var(--accent);font-weight:600}
+body:not(.product) pre{margin:0;padding:4px 0 20px;white-space:pre-wrap;overflow-wrap:break-word;font:.78em/1.5 ui-monospace,Menlo,monospace}
+/* On an iPhone the words follow the text size set in the iPhone's Settings, as the app does: the system's body font
+   carries that size (17 px at the start). Only iOS knows -webkit-touch-callout. */
+@supports (-webkit-touch-callout:none){
+  body:not(.product){font:-apple-system-body;line-height:1.6;font-family:"Avenir Next",-apple-system,sans-serif}
+  body:not(.product) h1{font-size:1.75em}
+  body:not(.product) h2{font-size:1.3em}
+  body:not(.product) h3{font-size:1.06em}
+  body:not(.product) footer{font-size:.88em}
+}
+/* Where a line holds few words (a phone at a large text size), long ones are divided and do not run off the edge. */
+body:not(.product) header,body:not(.product) main,body:not(.product) footer{container-type:inline-size;overflow-wrap:break-word}
+@container (max-width:17em){
+  h1,h2,h3,p,li,a{-webkit-hyphens:auto;hyphens:auto}
+  /* An address never gets a hyphen that is not in it. */
+  a[href^="mailto:"],a[href^="https:"]{-webkit-hyphens:none;hyphens:none}
+}

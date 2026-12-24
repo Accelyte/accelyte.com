@@ -57,6 +57,7 @@
 .product .label .table{border-top:.35cqw solid #000;padding-top:1.2cqw;margin-bottom:1.5cqw}
 .product .label .table b{display:block}
 .product .label .table span{display:flex;justify-content:space-between}
+.product .label .table .of{padding-left:2cqw}
 .product .label .table em{font-style:normal}
 
 /* The one moment of motion: the label is printed. */
